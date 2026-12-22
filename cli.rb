@@ -5,20 +5,20 @@
 class Cli < Formula
   desc "Pipekit CLI"
   homepage "https://pipekit.io/"
-  version "9.2.1"
+  version "9.2.2"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/pipekit/cli/releases/download/v9.2.1/cli_9.2.1_darwin_amd64.tar.gz"
-      sha256 "70dc2f3d0fa74d8f046761f34826ee563ff69435742150c48417dd7ff883b4d2"
+      url "https://github.com/pipekit/cli/releases/download/v9.2.2/cli_9.2.2_darwin_amd64.tar.gz"
+      sha256 "4fe748f107eb543af917c5466bbe5164207071a37b841686c03473c45dadb83e"
 
       define_method(:install) do
         bin.install "pipekit"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/pipekit/cli/releases/download/v9.2.1/cli_9.2.1_darwin_arm64.tar.gz"
-      sha256 "eaac61ba4e025030384b8cabf355ac81155a08d56d87c2fa50a63b06169d73cf"
+      url "https://github.com/pipekit/cli/releases/download/v9.2.2/cli_9.2.2_darwin_arm64.tar.gz"
+      sha256 "09f517f4f27874fe692121f5f59bbc1b0457b80e1d89bb8f11b1ad1deb59f89c"
 
       define_method(:install) do
         bin.install "pipekit"
@@ -28,15 +28,15 @@ class Cli < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/pipekit/cli/releases/download/v9.2.1/cli_9.2.1_linux_amd64.tar.gz"
-      sha256 "0164e03ca9367b7292f6034d8a7a85b09bfe308813e4f0180880effd0c121620"
+      url "https://github.com/pipekit/cli/releases/download/v9.2.2/cli_9.2.2_linux_amd64.tar.gz"
+      sha256 "a5790342acee1e39a1c829599f7944e71648042447eb5d66069a21c2cc0c4010"
       define_method(:install) do
         bin.install "pipekit"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/pipekit/cli/releases/download/v9.2.1/cli_9.2.1_linux_arm64.tar.gz"
-      sha256 "ee661cc063cc68fe6aa0a17901a2f5a2c104f3b696736b8a04b800f2da2b50fa"
+      url "https://github.com/pipekit/cli/releases/download/v9.2.2/cli_9.2.2_linux_arm64.tar.gz"
+      sha256 "13ca550eb48d0eb664f173eabece849cc0683ab14c12ae6a2a419bcdbe951d9f"
       define_method(:install) do
         bin.install "pipekit"
       end
